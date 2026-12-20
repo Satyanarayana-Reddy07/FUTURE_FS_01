@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>M V V SATYANARAYANA REDDY GOLUGURI | Full Stack Developer Portfolio</title>
+  <meta name="description" content="Portfolio of M V V SATYANARAYANA REDDY GOLUGURI, a full stack developer building web apps with HTML, CSS, JavaScript, Node.js and MongoDB. See projects, resume and contact details.">
+  <meta name="author" content="M V V SATYANARAYANA REDDY GOLUGURI">
+  <link rel="canonical" href="https://your-portfolio.vercel.app/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="M V V SATYANARAYANA REDDY GOLUGURI | Full Stack Developer">
+  <meta property="og:description" content="Projects, skills and resume of M V V SATYANARAYANA REDDY GOLUGURI.">
+  <meta property="og:image" content="https://your-portfolio.vercel.app/preview.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>💻</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Source+Serif+4:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"Person","name":"M V V SATYANARAYANA REDDY GOLUGURI","jobTitle":"Full Stack Developer","url":"https://your-portfolio.vercel.app/","sameAs":["https://github.com/Satyanarayana-Reddy07","https://www.linkedin.com/in/Satyanarayana-Reddy07"]}
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="nav">
+    <a class="logo" href="#top">YN.</a>
+    <nav aria-label="Main">
+      <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#resume">Resume</a><a href="#contact">Contact</a>
+    </nav>
+    <button id="theme" aria-label="Toggle dark mode">◐</button>
+  </header>
+
+  <main id="main">
+    <section id="top" class="hero">
+      <div>
+        <h1>Hi, I'm M V V SATYANARAYANA REDDY GOLUGURI.<br>I build full stack web apps.</h1>
+        <p class="lead">Full Stack Web Development Intern at Future Interns. I turn ideas into fast, responsive sites with a working backend behind them.</p>
+        <div class="actions">
+          <a class="btn primary" href="#projects">View projects</a>
+          <a class="btn" href="resume.pdf" download>Download resume</a>
+        </div>
+      </div>
+      <pre class="card code" aria-label="Profile summary"><code><span id="typed"></span><span class="cursor">▌</span></code></pre>
+    </section>
+
+    <section id="about">
+      <h2>About me</h2>
+      <p>I'm a BE CSE student from Srikakulam who enjoys building things for the web. I started with HTML and CSS, moved on to JavaScript, and now build complete apps with Node.js and databases. I care about clean code, simple design and pages that load fast.</p>
+      <p>Right now I'm doing a self-directed Full Stack internship, where each task is a real-world project: a portfolio, a mini CRM and a local business website.</p>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <div id="skillList" class="skills"></div>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="filters" id="filters" role="group" aria-label="Filter projects"></div>
+      <div class="grid" id="projectGrid"></div>
+    </section>
+
+    <section id="resume">
+      <h2>Resume</h2>
+      <div class="tabs" id="tabs" role="tablist"></div>
+      <ul class="timeline" id="timeline"></ul>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>Have a project or an opportunity? Send a message and I'll reply by email.</p>
+      <form id="contactForm" novalidate>
+        <label>Name <input name="name" required autocomplete="name"></label>
+        <label>Email <input name="email" type="email" required autocomplete="email"></label>
+        <label>Message <textarea name="message" rows="5" required></textarea></label>
+        <input name="website" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <button class="btn primary" type="submit">Send message</button>
+        <p id="status" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>© <span id="year"></span> M V V SATYANARAYANA REDDY GOLUGURI</p>
+    <p><a href="https://github.com/Satyanarayana-Reddy07">GitHub</a> · <a href="https://www.linkedin.com/in/Satyanarayana-Reddy07">LinkedIn</a> · <a href="mailto:mvvsatyanarayanareddygoluguri@gmail.com">Email</a></p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
