@@ -32,7 +32,7 @@ npx serve .               # or open index.html with VS Code Live Server
 2. **Frontend (Vercel/Netlify):** import repo → root dir `frontend`. Set `API_URL` in `frontend/script.js` to your Render URL + `/api/contact`.
 
 ## Screenshots
-## Screenshots
+
 
 ![Home Page](screenshots/Homepage.png)
 
