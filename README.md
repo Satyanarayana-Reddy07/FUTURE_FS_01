@@ -2,8 +2,8 @@
 
 Task 1 of the Future Interns Full Stack Web Development internship.
 
-**Live site:** https://your-portfolio.vercel.app
-**API:** https://your-backend.onrender.com
+**Live site:** https://futurefs01-frontend.vercel.app
+**API:** https://future-fs-01-eoyy.onrender.com
 
 ## Features
 - Responsive single-page portfolio: Hero, About, Skills, Projects, Resume, Contact
