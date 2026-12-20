@@ -1,6 +1,6 @@
 // ====== EDIT ONLY THE TEXT INSIDE "QUOTES". Never delete quotes, commas or brackets. ======
 // Do not type a double quote (") inside the text. Use a single quote (') if needed.
-const API_URL = "http://localhost:5000/api/contact"; // replace with your Render URL after deploying
+const API_URL = "https://future-fs-01-eoyy.onrender.com/api/contact"; // replace with your Render URL after deploying
 
 const skills = {
   "Frontend": ["HTML5", "CSS3", "JavaScript", "React", "Responsive design"],
