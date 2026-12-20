@@ -34,10 +34,10 @@ npx serve .               # or open index.html with VS Code Live Server
 ## Screenshots
 ## Screenshots
 
-![Home Page](screenshots/home.png)
+![Home Page](screenshots/Homepage.png)
 
-![Contact Form](screenshots/contact.png)
+![Contact Form](screenshots/Contact.png)
 
-![About and Skills](screenshots/about-skills.png)
+![About and Skills](screenshots/About%20and%20Skills.png)
 
-![Projects and Resume](screenshots/projects-resume.png)
+![Projects and Resume](screenshots/Projects%20and%20Resume.png)
