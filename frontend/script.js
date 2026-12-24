@@ -9,8 +9,8 @@ const skills = {
 };
 
 const projects = [
-  { title: "Mini CRM", type: "Full stack", desc: "Lead management app with status updates, notes and admin login.", tech: "React, Node, Express, MongoDB", github: "#", live: "#" },
-  { title: "Local Business Website", type: "Frontend", desc: "Responsive website for a local business with menu, gallery and enquiry form.", tech: "HTML, CSS, JavaScript", github: "#", live: "#" },
+  { title: "Mini CRM", type: "Full stack", desc: "Lead management app with status updates, notes and admin login.", tech: "React, Node, Express, MongoDB", github: "https://github.com/Satyanarayana-Reddy07/FUTURE_FS_02.git", live: "https://future-fs-02-nkgj.onrender.com/" },
+  { title: "Local Business Website", type: "Frontend", desc: "Responsive website for a local business with menu, gallery and enquiry form.", tech: "HTML, CSS, JavaScript", github: "https://github.com/Satyanarayana-Reddy07/FUTURE_FS_03.git", live: "https://satyanarayana-reddy07.github.io/FUTURE_FS_03/" },
   
 
 ];
